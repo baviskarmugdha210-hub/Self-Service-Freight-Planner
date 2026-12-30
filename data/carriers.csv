@@ -1,0 +1,7 @@
+carrier,cost_per_km,fixed_fee,delay_probability,transit_speed,expedite_cost
+BlueDart,12.5,180,0.1,650,900
+Delhivery,10.8,150,0.16,600,750
+DTDC,9.5,130,0.2,550,650
+Ecom Express,8.8,120,0.23,520,600
+XpressBees,9.2,125,0.19,560,650
+Gati,11.5,160,0.13,620,800
